@@ -37,6 +37,6 @@ def car_by_brand(request, brand_id):
     }
     return render(request, 'main/index.html', context)
 
-def add_book(request: HttpRequest):
+def add_car(request: HttpRequest):
     print(request.GET)
-    return render(request, 'main/add_book.html')
+    return render(request, 'main/add_car.html')
