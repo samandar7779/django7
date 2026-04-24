@@ -10,7 +10,7 @@ def home(request):
     context = {
         'brands': brands,
         'cars': cars,
-        'title': "Kitoblar olami"
+        'title': "Mashinalar"
     }
     return render(request, 'main/index.html', context)
 
